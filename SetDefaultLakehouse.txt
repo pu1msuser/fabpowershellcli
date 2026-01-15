@@ -1,0 +1,8 @@
+set datanb1.Notebook -f -q lakehouse -i {
+  "known_lakehouses": [
+    {"id": "1fcb8f5e-a465-488e-aeaa-6699aeee3301"}
+  ],
+  "default_lakehouse": "1fcb8f5e-a465-488e-aeaa-6699aeee3301",
+  "default_lakehouse_name": "lh2",
+  "default_lakehouse_workspace_id": "fb107b2a-4a38-47b1-9dd8-18eba36694d0"
+}
